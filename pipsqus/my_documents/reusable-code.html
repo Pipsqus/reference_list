@@ -51,4 +51,6 @@ soundfont $HOME/soundfonts/my-sound-font.sf2
 ## download an entire website
 wget --recursive --no-clobber --page-requisites --html-extension --convert-links --restrict-file-names=windows --domains example.com --no-parent --level=inf --limit-rate=100k --wait=2 https://example.com
 
+## ffmpeg conversion to other formats
+for i in *.flac; do ffmpeg -i "$i" "${i%.*}.mp3"; done
 </pre>
