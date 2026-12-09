@@ -56,4 +56,8 @@ for i in *.flac; do ffmpeg -i "$i" "${i%.*}.mp3"; done
 
 ## 4 spaces to tabs
 unexpand -t 4 myfile > tmp && mv tmp myfile
+
+## dotnet telemetry
+echo 'export DOTNET_CLI_TELEMETRY_OPTOUT=1' >> ~/.bashrc
+source ~/.bashrc
 </pre>
